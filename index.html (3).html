@@ -1,0 +1,2130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>UR HOME COMPANY - Premium Real Estate in Lagos</title>
+<style>
+  /* Reset */
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+  body, h1, h2, h3, h4, h5, h6, p, ul, li, figure, figcaption, blockquote, dl, dd {
+    margin: 0; padding: 0;
+  }
+  ul {
+    list-style: none;
+  }
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+  img {
+    max-width: 100%;
+    display: block;
+  }
+  button {
+    border: none;
+    cursor: pointer;
+    font: inherit;
+    background: none;
+  }
+  input, select, textarea {
+    font: inherit;
+    padding: 0.5rem;
+    border: 1.5px solid #ddd;
+    border-radius: 5px;
+    width: 100%;
+    transition: border-color 0.3s ease;
+  }
+  input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #D71920;
+  }
+  /* Colors & typography & base */
+  :root {
+    --red-primary: #D71920;
+    --black: #171717;
+    --white: #FFFFFF;
+    --grey-light: #F5F5F5;
+    --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    --max-width: 1200px;
+  }
+  body {
+    font-family: var(--font-family);
+    background-color: var(--grey-light);
+    color: var(--black);
+    line-height: 1.55;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  h1, h2, h3, h4 {
+    font-weight: 700;
+    color: var(--black);
+  }
+  h1 {
+    font-size: 2.8rem;
+    line-height: 1.1;
+  }
+  h2 {
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+  }
+  h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.6rem;
+  }
+  p, span, label {
+    font-size: 1rem;
+    color: var(--black);
+  }
+  button.primary-btn, button.secondary-btn {
+    font-weight: 700;
+    border-radius: 30px;
+    text-align: center;
+    padding: 0.85rem 2.2rem;
+    transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.25s ease;
+    user-select: none;
+  }
+  button.primary-btn {
+    background-color: var(--red-primary);
+    color: var(--white);
+  }
+  button.primary-btn:hover, button.primary-btn:focus {
+    background-color: #b11419;
+    box-shadow: 0 6px 14px rgba(215, 25, 32, 0.4);
+  }
+  button.secondary-btn {
+    background-color: var(--white);
+    border: 2.5px solid var(--red-primary);
+    color: var(--red-primary);
+  }
+  button.secondary-btn:hover, button.secondary-btn:focus {
+    background-color: var(--red-primary);
+    color: var(--white);
+    box-shadow: 0 6px 14px rgba(215, 25, 32, 0.4);
+  }
+  .container {
+    max-width: var(--max-width);
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 1.5rem;
+  }
+  /* Scroll smooth */
+  html {
+    scroll-behavior: smooth;
+  }
+  /* Utility */
+  .visually-hidden {
+    border: 0 !important;
+    clip: rect(1px, 1px, 1px, 1px) !important;
+    -webkit-clip-path: inset(50%) !important;
+    clip-path: inset(50%) !important;
+    height: 1px !important; 
+    margin: -1px !important; 
+    overflow: hidden !important; 
+    padding: 0 !important; 
+    position: absolute !important; 
+    width: 1px !important; 
+    white-space: nowrap !important; 
+  }
+  /* Navbar */
+  nav {
+    background-color: var(--black);
+    color: var(--white);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 5px 14px rgba(0,0,0,0.7);
+  }
+  nav .nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+  }
+  /* Logo container */
+  .logo-container {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+  }
+  /* Logo text */
+  .logo-text {
+    font-weight: 900;
+    font-size: 1.6rem;
+    letter-spacing: 0.15em;
+    color: var(--white);
+    user-select: none;
+  }
+  /* Navigation menu */
+  ul.nav-menu {
+    display: flex;
+    gap: 2.2rem;
+  }
+  ul.nav-menu li {
+    position: relative;
+  }
+  ul.nav-menu li a {
+    color: var(--white);
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 0.2rem 0.3rem;
+    border-radius: 4px;
+    transition: background-color 0.25s ease;
+  }
+  ul.nav-menu li a:hover,
+  ul.nav-menu li a:focus,
+  ul.nav-menu li a.active {
+    background-color: var(--red-primary);
+    box-shadow: 0 3px 12px rgba(215, 25, 32, 0.6);
+    outline-offset: 3px;
+  }
+  /* Schedule Viewing Button in nav */
+  .nav-schedule-btn {
+    background-color: var(--red-primary);
+    border-radius: 30px;
+    padding: 0.5rem 1.8rem;
+    font-weight: 700;
+    color: var(--white);
+    box-shadow: 0 3px 6px rgba(215, 25, 32, 0.7);
+    border: none;
+    transition: background-color 0.25s ease, box-shadow 0.3s ease;
+    user-select: none;
+  }
+  .nav-schedule-btn:hover,
+  .nav-schedule-btn:focus {
+    background-color: #b11419;
+    box-shadow: 0 8px 18px rgba(215, 25, 32, 0.9);
+  }
+  /* Mobile nav hamburger */
+  .hamburger-btn {
+    display: none;
+    flex-direction: column;
+    gap: 4px;
+    cursor: pointer;
+  }
+  .hamburger-btn div {
+    width: 24px;
+    height: 3px;
+    background-color: var(--white);
+    border-radius: 2px;
+  }
+
+  /* Mobile nav show/hide */
+  @media (max-width: 992px){
+    ul.nav-menu {
+      position: fixed;
+      top: 61px;
+      right: -100%;
+      width: 240px;
+      height: calc(100vh - 61px);
+      background-color: var(--black);
+      flex-direction: column;
+      padding: 2rem 1.5rem;
+      gap: 1.6rem;
+      box-shadow: -4px 0 16px rgba(0,0,0,0.5);
+      transition: right 0.3s ease;
+      z-index: 1100;
+    }
+    ul.nav-menu.open {
+      right: 0;
+    }
+    .nav-schedule-btn {
+      width: 100%;
+      text-align: center;
+      padding: 0.7rem 0;
+      font-size: 1.1rem;
+    }
+    nav .nav-container {
+      padding: 1rem 1rem;
+    }
+    .hamburger-btn {
+      display: flex;
+    }
+  }
+
+  /* Hero section */
+  #hero {
+    position: relative;
+    background: url('https://images.unsplash.com/photo-1600585154340-be6161e5e07a?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+    height: 85vh;
+    min-height: 480px;
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 0 1.5rem;
+  }
+  #hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(23, 23, 23, 0.65);
+    z-index: 0;
+  }
+  #hero .hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  #hero .tagline {
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    margin-bottom: 1rem;
+    color: #e08c8e;
+    text-transform: uppercase;
+    user-select: none;
+  }
+  #hero h1 {
+    font-size: 3rem;
+    font-weight: 900;
+    letter-spacing: 0.15em;
+    margin-bottom: 1rem;
+    line-height: 1.1;
+    user-select: none;
+  }
+  #hero p {
+    font-size: 1.2rem;
+    max-width: 640px;
+    margin: 0 auto 2rem auto;
+    user-select: none;
+    color: #f0d7d9cc;
+  }
+  #hero .hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 2.8rem;
+  }
+  #hero .hero-buttons button {
+    min-width: 160px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    border-radius: 30px;
+  }
+
+  /* Property Search Panel */
+  #hero .search-panel {
+    position: relative;
+    background-color: var(--white);
+    border-radius: 12px;
+    padding: 1.8rem 1.8rem 2.4rem;
+    max-width: 920px;
+    margin: 0 auto;
+    box-shadow: 0 10px 30px rgb(215 25 32 / 0.27);
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1.3rem 1.6rem;
+    user-select: none;
+  }
+  #hero .search-panel label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 0.35rem;
+    color: var(--black);
+  }
+  #hero .search-panel select,
+  #hero .search-panel input[type="text"] {
+    border-color: #d9d9d9;
+    font-size: 1rem;
+  }
+  #hero .search-panel button {
+    grid-column: span 1;
+    background-color: var(--red-primary);
+    color: var(--white);
+    font-weight: 700;
+    font-size: 1.1rem;
+    border-radius: 30px;
+    padding: 0.75rem 1.5rem;
+    white-space: nowrap;
+    align-self: end;
+    border: none;
+    box-shadow: 0 7px 17px rgba(215, 25, 32, 0.6);
+    transition: background-color 0.3s ease;
+    user-select: none;
+  }
+  #hero .search-panel button:hover, #hero .search-panel button:focus {
+    background-color: #b11419;
+  }
+  @media (max-width: 650px) {
+    #hero .hero-buttons {
+      flex-direction: column;
+    }
+    #hero .search-panel {
+      grid-template-columns: 1fr;
+      padding-bottom: 2rem;
+    }
+    #hero .search-panel button {
+      grid-column: 1 / -1;
+      width: 100%;
+    }
+  }
+
+  /* Sections shared */
+
+  main > section {
+    padding: 4rem 0;
+    background-color: var(--white);
+    border-radius: 12px;
+    box-shadow: 0 2px 14px rgb(23 23 23 / 0.08);
+    margin-bottom: 3.5rem;
+  }
+  main > section:last-child {
+    margin-bottom: 0;
+  }
+  section .section-header {
+    max-width: var(--max-width);
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 3rem;
+    padding: 0 1.5rem;
+    text-align: center;
+  }
+  section .section-header h2 {
+    font-weight: 900;
+    font-size: 2.6rem;
+    letter-spacing: 0.07em;
+    color: var(--black);
+    user-select: none;
+  }
+  section .section-header p {
+    font-weight: 500;
+    font-size: 1.15rem;
+    color: #444444;
+    margin-top: 0.8rem;
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+    user-select: none;
+  }
+
+
+  /***** ABOUT US SECTION *****/
+  #about-us .about-grid {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    display: grid;
+    gap: 2rem 3rem;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    padding: 0 1.5rem;
+    align-items: center;
+  }
+  #about-us .text-content p {
+    font-size: 1.05rem;
+    line-height: 1.65;
+    margin-bottom: 2rem;
+    color: #222222;
+    user-select: none;
+  }
+  #about-us .values-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 1rem 2rem;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  #about-us .value-item {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--red-primary);
+    border-bottom: 2px solid var(--red-primary);
+    padding-bottom: 0.15em;
+    user-select: none;
+  }
+  #about-us .img-content img {
+    border-radius: 14px;
+    height: auto;
+    object-fit: cover;
+    box-shadow: 0 7px 21px rgb(0 0 0 / 0.15);
+    transition: transform 0.3s ease;
+  }
+  #about-us .img-content img:hover {
+    transform: scale(1.015);
+  }
+
+  /* SERVICES SECTION */
+  #services .services-grid {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    display: grid;
+    gap: 2.6rem;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    padding: 0 1.5rem;
+  }
+  .service-card {
+    background-color: var(--grey-light);
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgb(23 23 23 / 0.08);
+    padding: 2rem 1.5rem 2.5rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    user-select: none;
+    transition: transform 0.3s ease;
+  }
+  .service-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 18px 44px rgba(215, 25, 32, 0.25);
+  }
+  .service-icon {
+    background-color: var(--red-primary);
+    color: var(--white);
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.25rem;
+    font-size: 2.4rem;
+    box-shadow: 0 4px 15px rgba(215, 25, 32, 0.5);
+  }
+  .service-title {
+    font-weight: 900;
+    font-size: 1.3rem;
+    color: var(--black);
+    margin-bottom: 0.6rem;
+    text-align: center;
+  }
+  .service-desc {
+    color: #171717cc;
+    font-size: 1rem;
+    text-align: center;
+    line-height: 1.5;
+  }
+
+  /* FEATURED PROPERTIES */
+  #featured-properties .properties-grid {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  }
+  .property-card {
+    background-color: var(--white);
+    border-radius: 14px;
+    box-shadow: 0 4px 22px rgb(0 0 0 / 0.1);
+    overflow: hidden;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    user-select: none;
+  }
+  .property-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 17px 44px rgb(215 25 32 / 0.27);
+  }
+  .property-image-container {
+    position: relative;
+    overflow: hidden;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+  .property-image-container img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+  }
+  .property-card:hover .property-image-container img {
+    transform: scale(1.05);
+  }
+  .property-label {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    padding: 0.3rem 1rem;
+    font-size: 0.75rem;
+    font-weight: 900;
+    border-radius: 30px;
+    text-transform: uppercase;
+    color: var(--white);
+    user-select: none;
+  }
+  .label-sale {
+    background-color: var(--red-primary);
+    box-shadow: 0 0 10px rgba(215, 25, 32, 0.9);
+  }
+  .label-rent {
+    background-color: #e06f52;
+    box-shadow: 0 0 10px rgba(224, 111, 82, 0.8);
+  }
+  .label-sample {
+    background-color: #5a6dad;
+    box-shadow: 0 0 10px rgba(90, 109, 173, 0.85);
+  }
+  .property-content {
+    padding: 1rem 1.4rem 1.4rem 1.4rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+  .property-title {
+    font-weight: 800;
+    font-size: 1.2rem;
+    margin-bottom: 0.4rem;
+    color: var(--black);
+  }
+  .property-location {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #555555cc;
+    margin-bottom: 0.4rem;
+    letter-spacing: 0.03em;
+  }
+  .property-category {
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--red-primary);
+    margin-bottom: 0.65rem;
+  }
+  .property-price {
+    font-size: 1.1rem;
+    font-weight: 900;
+    color: var(--red-primary);
+    margin-bottom: 1rem;
+    user-select: none;
+  }
+  .property-details {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    color: #666666cc;
+  }
+  .property-detail-item {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    user-select: none;
+  }
+  .property-detail-item svg {
+    width: 16px;
+    height: 16px;
+    fill: var(--red-primary);
+  }
+  .view-details-btn {
+    margin-top: 1.2rem;
+    align-self: flex-start;
+    padding: 0.45rem 0.95rem;
+    border-radius: 30px;
+    background-color: var(--red-primary);
+    color: var(--white);
+    font-weight: 700;
+    font-size: 0.95rem;
+    box-shadow: 0 5px 15px rgba(215, 25, 32, 0.5);
+    user-select: none;
+    border: none;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  }
+  .view-details-btn:hover, .view-details-btn:focus {
+    background-color: #b11419;
+    box-shadow: 0 8px 22px rgba(215, 25, 32, 0.8);
+  }
+
+
+  /* PROPERTY DETAILS MODAL */
+  #property-modal {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(23, 23, 23, 0.8);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1500;
+    overflow-y: auto;
+  }
+  #property-modal.open {
+    display: flex;
+  }
+  #property-modal .modal-content {
+    background-color: var(--white);
+    border-radius: 14px;
+    max-width: 920px;
+    width: 90%;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 15px 48px rgb(23 23 23 / 0.35);
+    animation: fadeSlideDown 0.35s ease forwards;
+    position: relative;
+  }
+  @keyframes fadeSlideDown {
+    from {
+      opacity: 0;
+      transform: translateY(-40px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  #property-modal .modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.4rem 2rem 1rem 2rem;
+    border-bottom: 1.5px solid #ddd;
+  }
+  #property-modal .modal-header h3 {
+    font-size: 1.9rem;
+    color: var(--black);
+    font-weight: 900;
+    user-select: none;
+  }
+  #property-modal .close-btn {
+    background-color: transparent;
+    padding: 0.2rem 0.5rem;
+    font-size: 1.8rem;
+    font-weight: 900;
+    line-height: 1;
+    color: var(--red-primary);
+    border-radius: 4px;
+    transition: color 0.25s ease;
+  }
+  #property-modal .close-btn:hover,
+  #property-modal .close-btn:focus {
+    color: #b11419;
+    outline: none;
+  }
+  #property-modal .modal-body {
+    padding: 1.5rem 2rem 2.5rem 2rem;
+  }
+  #property-modal .modal-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+  }
+  #property-modal .modal-gallery img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+    cursor: zoom-in;
+    transition: transform 0.3s ease;
+  }
+  #property-modal .modal-gallery img:hover {
+    transform: scale(1.08);
+  }
+  #property-modal .property-info {
+    font-size: 0.98rem;
+    line-height: 1.55;
+    color: #222222dd;
+    margin-bottom: 1.5rem;
+  }
+  #property-modal .property-info strong {
+    font-weight: 700;
+    color: var(--red-primary);
+  }
+  #property-modal .features-list {
+    display: flex;
+    gap: 1.8rem;
+    margin-bottom: 2rem;
+    user-select: none;
+  }
+  #property-modal .feature-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 700;
+    color: var(--red-primary);
+  }
+  #property-modal .feature-item svg {
+    width: 20px;
+    height: 20px;
+  }
+  #property-modal .modal-buttons {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+  }
+  #property-modal .modal-btn {
+    flex: 1 1 220px;
+    background-color: var(--red-primary);
+    color: var(--white);
+    border-radius: 30px;
+    padding: 0.78rem 1.5rem;
+    font-weight: 700;
+    font-size: 1.1rem;
+    text-align: center;
+    box-shadow: 0 7px 25px rgba(215, 25, 32, 0.6);
+    transition: background-color 0.3s ease;
+  }
+  #property-modal .modal-btn:hover, #property-modal .modal-btn:focus {
+    background-color: #b11419;
+  }
+  @media (max-width: 520px) {
+    #property-modal .modal-gallery {
+      grid-template-columns: 1fr;
+    }
+    #property-modal .features-list {
+      flex-direction: column;
+    }
+    #property-modal .modal-buttons {
+      flex-direction: column;
+    }
+  }
+
+  /* GALLERY */
+  #gallery {
+    max-width: var(--max-width);
+    margin: 0 auto 4rem auto;
+    padding: 0 1.5rem;
+  }
+  #gallery .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.4rem;
+  }
+  #gallery .gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 14px;
+    cursor: pointer;
+    user-select: none;
+    box-shadow: 0 4px 15px rgb(0 0 0 / 0.08);
+    transition: box-shadow 0.3s ease;
+  }
+  #gallery .gallery-item:hover {
+    box-shadow: 0 11px 28px rgb(215, 25, 32, 0.3);
+  }
+  #gallery .gallery-item img {
+    height: 180px;
+    object-fit: cover;
+    width: 100%;
+    transition: transform 0.3s ease;
+    border-radius: 14px;
+  }
+  #gallery .gallery-item:hover img {
+    transform: scale(1.07);
+  }
+
+  /* Gallery modal (enlarge image) */
+  #gallery-modal {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(23, 23, 23, 0.85);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1501;
+    cursor: zoom-out;
+  }
+  #gallery-modal.open {
+    display: flex;
+  }
+  #gallery-modal img {
+    max-width: 90vw;
+    max-height: 85vh;
+    border-radius: 14px;
+    box-shadow: 0 8px 36px rgba(0, 0, 0, 0.6);
+  }
+
+  /* WHY CHOOSE US */
+  #why-choose-us .choices-grid {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    display: grid;
+    gap: 1.8rem 2.4rem;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  }
+  .choice-card {
+    background-color: var(--white);
+    border-radius: 14px;
+    padding: 1.8rem 1.4rem 2rem 1.4rem;
+    box-shadow: 0 8px 30px rgb(23 23 23 / 0.07);
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    transition: box-shadow 0.3s ease, transform 0.25s ease;
+    user-select: none;
+    cursor: default;
+  }
+  .choice-card:hover {
+    box-shadow: 0 20px 48px rgb(215 25 32 / 0.25);
+    transform: translateY(-6px);
+  }
+  .choice-icon-container {
+    background-color: var(--red-primary);
+    color: var(--white);
+    border-radius: 50%;
+    width: 54px;
+    height: 54px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 5px 18px rgba(215, 25, 32, 0.6);
+  }
+  .choice-icon-container svg {
+    width: 28px;
+    height: 28px;
+    fill: var(--white);
+  }
+  .choice-texts {
+    flex: 1;
+  }
+  .choice-title {
+    font-weight: 900;
+    font-size: 1.15rem;
+    margin-bottom: 6px;
+    color: var(--black);
+  }
+  .choice-desc {
+    font-size: 1rem;
+    color: #333333dd;
+    line-height: 1.45;
+  }
+
+  /* TESTIMONIALS */
+  #testimonials {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 1.5rem 3rem 1.5rem;
+  }
+  .testimonials-slider {
+    display: flex;
+    gap: 1.4rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+  }
+  .testimonial-card {
+    min-width: 320px;
+    max-width: 320px;
+    background-color: var(--white);
+    border-radius: 14px;
+    padding: 1.8rem 1.6rem 2.4rem 1.6rem;
+    box-shadow: 0 7px 22px rgb(23 23 23 / 0.1);
+    scroll-snap-align: start;
+    user-select: none;
+    display: flex;
+    flex-direction: column;
+  }
+  .testimonial-text {
+    color: #333333cc;
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-bottom: 1.25rem;
+    font-style: italic;
+  }
+  .testimonial-author {
+    font-weight: 800;
+    color: var(--red-primary);
+    font-size: 1.05rem;
+  }
+  /* Hide scrollbar */
+  .testimonials-slider::-webkit-scrollbar {
+    display: none;
+  }
+  .testimonials-slider {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  /* CONTACT SECTION */
+  #contact-us {
+    max-width: var(--max-width);
+    margin: 0 auto 3rem auto;
+    padding: 0 1.5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    background-color: var(--white);
+    border-radius: 14px;
+    box-shadow: 0 7px 22px rgb(23 23 23 / 0.1);
+  }
+  @media (max-width: 860px) {
+    #contact-us {
+      grid-template-columns: 1fr;
+    }
+  }
+  #contact-us .info-section {
+    display: flex;
+    flex-direction: column;
+    gap: 1.3rem;
+    user-select: none;
+  }
+  #contact-us h2 {
+    margin-bottom: 1rem;
+  }
+  .info-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: var(--red-primary);
+  }
+  .info-icon {
+    width: 26px;
+    height: 26px;
+  }
+  .info-text a {
+    color: var(--black);
+    font-weight: 700;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+  }
+  .info-text a:hover {
+    color: var(--red-primary);
+  }
+  .social-icons {
+    display: flex;
+    gap: 1.3rem;
+    margin-top: 1rem;
+  }
+  .social-icons a {
+    color: var(--red-primary);
+    font-size: 1.7rem;
+    user-select: none;
+  }
+  .social-icons a:hover {
+    color: #b11419;
+  }
+  /* Contact form */
+  #contact-us form {
+    max-width: 480px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+  #contact-us form label {
+    font-weight: 700;
+    color: var(--black);
+  }
+  #contact-us form input,
+  #contact-us form textarea {
+    border-radius: 8px;
+    border: 1.5px solid #ddd;
+    color: var(--black);
+    font-size: 1rem;
+    padding: 0.6rem 1rem;
+    resize: vertical;
+  }
+  #contact-us form textarea {
+    min-height: 120px;
+  }
+  #contact-us form button {
+    margin-top: 0.5rem;
+    background-color: var(--red-primary);
+    padding: 0.85rem;
+    color: var(--white);
+    font-weight: 900;
+    font-size: 1.15rem;
+    border-radius: 30px;
+    box-shadow: 0 8px 25px rgba(215, 25, 32, 0.5);
+    transition: background-color 0.3s ease;
+    user-select: none;
+  }
+  #contact-us form button:hover, #contact-us form button:focus {
+    background-color: #b11419;
+    box-shadow: 0 11px 30px rgba(215, 25, 32, 0.7);
+  }
+  #contact-message {
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: #0a8222;
+    margin-top: 0.3rem;
+    user-select: none;
+  }
+  /* WhatsApp button styling */
+  .whatsapp-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: #25d366;
+    color: #fff;
+    padding: 0.5rem 1.1rem;
+    border-radius: 26px;
+    box-shadow: 0 6px 17px #25d366aa;
+    font-weight: 700;
+    font-size: 1.05rem;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+    user-select: none;
+  }
+  .whatsapp-btn:hover, .whatsapp-btn:focus {
+    background-color: #1ebe56;
+  }
+  .whatsapp-btn svg {
+    width: 22px;
+    height: 22px;
+    fill: white;
+  }
+
+  /* FOOTER */
+  footer {
+    background-color: var(--black);
+    color: var(--white);
+    padding: 3rem 1.5rem;
+  }
+  .footer-container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 3rem 2.2rem;
+    align-items: flex-start;
+  }
+  footer .footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    margin-bottom: 1rem;
+    user-select: none;
+  }
+  footer .footer-logo-text {
+    font-weight: 900;
+    font-size: 1.5rem;
+    letter-spacing: 0.15em;
+    color: var(--white);
+  }
+  footer .footer-intro {
+    font-size: 0.93rem;
+    max-width: 320px;
+    color: #dcdcdccc;
+    line-height: 1.5;
+    user-select: none;
+  }
+  footer .footer-list {
+    list-style: none;
+  }
+  footer .footer-list li {
+    margin-bottom: 1rem;
+  }
+  footer .footer-list li a {
+    color: #dcdcdccc;
+    font-weight: 600;
+    transition: color 0.25s ease;
+    user-select: none;
+  }
+  footer .footer-list li a:hover {
+    color: var(--red-primary);
+  }
+  footer .footer-contact .contact-item {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    margin-bottom: 1.3rem;
+  }
+  footer .footer-contact .contact-item svg {
+    width: 22px;
+    height: 22px;
+    fill: var(--red-primary);
+    user-select: none;
+  }
+  footer .footer-bottom {
+    text-align: center;
+    margin-top: 3rem;
+    font-size: 0.9rem;
+    color: #b5b5b5cc;
+    user-select: none;
+  }
+
+  /* Media queries for typography and spacing */
+  @media (max-width: 960px) {
+    h1 {
+      font-size: 2.4rem;
+    }
+    h2 {
+      font-size: 1.9rem;
+    }
+  }
+  @media (max-width: 640px) {
+    h1 {
+      font-size: 1.95rem;
+    }
+    h2 {
+      font-size: 1.6rem;
+    }
+    body {
+      font-size: 0.93rem;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+  <div class="nav-container" role="navigation" aria-label="Primary navigation">
+    <a href="#hero" class="logo-container" aria-label="UR HOME COMPANY Home">
+      <svg class="logo-svg" xmlns="http://www.w3.org/2000/svg" width="38" height="38" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <path fill="#D71920" d="M32 5L6 26h6v33h38V26h6L32 5z"/>
+        <path fill="#171717" d="M32 10L14 26v29h36V26L32 10z"/>
+        <text x="32" y="49" text-anchor="middle" fill="#fff" font-family="Segoe UI, Tahoma, Geneva, Verdana, sans-serif" font-weight="700" font-size="12">UR HOME</text>
+      </svg>
+      <span class="logo-text">UR HOME</span>
+    </a>
+    <button aria-label="Open menu" aria-expanded="false" aria-controls="primary-menu" class="hamburger-btn" id="hamburger-btn">
+      <div></div>
+      <div></div>
+      <div></div>
+    </button>
+    <ul id="primary-menu" class="nav-menu" role="menubar">
+      <li role="none"><a role="menuitem" href="#hero" class="active">Home</a></li>
+      <li role="none"><a role="menuitem" href="#about-us">About Us</a></li>
+      <li role="none"><a role="menuitem" href="#featured-properties">Properties</a></li>
+      <li role="none"><a role="menuitem" href="#services">Our Services</a></li>
+      <li role="none"><a role="menuitem" href="#gallery">Gallery</a></li>
+      <li role="none"><a role="menuitem" href="#testimonials">Testimonials</a></li>
+      <li role="none"><a role="menuitem" href="#contact-us">Contact Us</a></li>
+      <li role="none"><button class="nav-schedule-btn" tabindex="0" aria-label="Schedule a viewing">Schedule a Viewing</button></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header id="hero" role="banner">
+  <div class="hero-content" tabindex="0">
+    <p class="tagline" aria-label="Company slogan">YOUR TRUSTED REAL ESTATE PARTNER IN LAGOS</p>
+    <h1>Discover Properties. Experience Exceptional Living.</h1>
+    <p>Find your dream home or the perfect investment property with UR HOME COMPANY. We bring you closer to exceptional properties and better real estate opportunities.</p>
+    <div class="hero-buttons">
+      <button class="primary-btn" id="scrollToProperties" type="button">Explore Properties</button>
+      <button class="secondary-btn" id="scrollToContact" type="button">Contact Us</button>
+    </div>
+    <form id="property-search" class="search-panel" aria-label="Search properties">
+      <div>
+        <label for="search-location">Location</label>
+        <select id="search-location" name="location" aria-required="true" aria-describedby="location-help">
+          <option value="">All Locations</option>
+          <option value="Lekki">Lekki</option>
+          <option value="Ikoyi">Ikoyi</option>
+          <option value="Victoria Island">Victoria Island</option>
+          <option value="Ajah">Ajah</option>
+          <option value="Ikeja">Ikeja</option>
+          <option value="Banana Island">Banana Island</option>
+        </select>
+        <small id="location-help" class="visually-hidden">Select property location</small>
+      </div>
+      <div>
+        <label for="search-type">Property Type</label>
+        <select id="search-type" name="type" aria-required="true" aria-describedby="type-help">
+          <option value="">All Types</option>
+          <option value="Luxury Duplex">Luxury Duplex</option>
+          <option value="Modern Apartment">Modern Apartment</option>
+          <option value="Detached House">Detached House</option>
+          <option value="Semi-Detached">Semi-Detached House</option>
+          <option value="Terrace House">Terrace House</option>
+          <option value="Residential Land">Residential Land</option>
+          <option value="Commercial Property">Commercial Property</option>
+        </select>
+        <small id="type-help" class="visually-hidden">Select property type</small>
+      </div>
+      <div>
+        <label for="search-price">Price Range</label>
+        <select id="search-price" name="price" aria-required="true" aria-describedby="price-help">
+          <option value="">All Prices</option>
+          <option value="below5">Below ₦5,000,000</option>
+          <option value="5to20">₦5,000,000 - ₦20,000,000</option>
+          <option value="20to50">₦20,000,001 - ₦50,000,000</option>
+          <option value="above50">Above ₦50,000,000</option>
+        </select>
+        <small id="price-help" class="visually-hidden">Select price range</small>
+      </div>
+      <div>
+        <button type="submit" aria-label="Search properties by selected filters">Search Properties</button>
+      </div>
+    </form>
+  </div>
+</header>
+
+<main id="main-content">
+
+<!-- ABOUT US -->
+<section id="about-us" tabindex="-1" aria-labelledby="about-header">
+  <header class="section-header">
+    <h2 id="about-header">About UR HOME COMPANY</h2>
+    <p>Modern, professional real estate solutions dedicated to connecting you with Lagos’ finest properties.</p>
+  </header>
+  <div class="about-grid">
+    <div class="text-content" aria-label="About Our Company and Our Mission, Vision, Values">
+      <p><strong>About Our Company</strong><br>UR HOME COMPANY is a premier real estate firm located in Lagos, Nigeria, dedicated to providing exceptional property discovery, acquisition, rental, and management services. We pride ourselves on professionalism, transparency, and client-focused solutions, helping clients find their ideal properties with ease and confidence.</p>
+      <p><strong>Our Mission</strong><br>To deliver premium real estate experiences with integrity, expertise, and personalized service tailored to each client’s unique needs.</p>
+      <p><strong>Our Vision</strong><br>To be the most trusted and innovative real estate company in Lagos, recognized for our quality service and excellence in property solutions.</p>
+      <p><strong>Our Values</strong></p>
+      <div class="values-list" role="list">
+        <div class="value-item" role="listitem">Integrity</div>
+        <div class="value-item" role="listitem">Client-Centric</div>
+        <div class="value-item" role="listitem">Excellence</div>
+        <div class="value-item" role="listitem">Innovation</div>
+        <div class="value-item" role="listitem">Transparency</div>
+        <div class="value-item" role="listitem">Sustainability</div>
+      </div>
+    </div>
+    <div class="img-content" aria-hidden="true">
+      <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=75" alt="Modern luxury building exterior, representing UR HOME COMPANY professionalism and architectural excellence" loading="lazy" decoding="async" />
+    </div>
+  </div>
+</section>
+
+<!-- OUR SERVICES -->
+<section id="services" tabindex="-1" aria-labelledby="services-header">
+  <header class="section-header">
+    <h2 id="services-header">Our Services</h2>
+    <p>Comprehensive real estate solutions tailored to your unique needs.</p>
+  </header>
+  <div class="services-grid" role="list">
+    <article class="service-card" role="listitem" tabindex="0" aria-label="Property Sales">
+      <div class="service-icon" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><path fill="none" stroke="#fff" stroke-width="3" d="M32 12 L16 30 H48 L32 12 Z M17 31 V52 H27 V40 H37 V52 H47 V31"/></svg>
+      </div>
+      <h3 class="service-title">Property Sales</h3>
+      <p class="service-desc">Helping clients explore and acquire residential and commercial properties with confidence and ease.</p>
+    </article>
+    <article class="service-card" role="listitem" tabindex="0" aria-label="Property Rentals and Leasing">
+      <div class="service-icon" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect fill="none" stroke="#fff" stroke-width="3" x="14" y="20" width="36" height="26" rx="3" ry="3" /><circle fill="#fff" cx="50" cy="45" r="4"/></svg>
+      </div>
+      <h3 class="service-title">Property Rentals and Leasing</h3>
+      <p class="service-desc">Connecting prospective tenants with suitable residential and commercial properties seamlessly.</p>
+    </article>
+    <article class="service-card" role="listitem" tabindex="0" aria-label="Property Management">
+      <div class="service-icon" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><path fill="none" stroke="#fff" stroke-width="3" d="M22 54 L42 40 L42 18" /><circle fill="#fff" cx="22" cy="44" r="6"/></svg>
+      </div>
+      <h3 class="service-title">Property Management</h3>
+      <p class="service-desc">Supporting property owners with tenant coordination, oversight, and maintenance arrangements.</p>
+    </article>
+    <article class="service-card" role="listitem" tabindex="0" aria-label="Real Estate Consultancy">
+      <div class="service-icon" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><path fill="none" stroke="#fff" stroke-width="3" d="M32 12 L52 20 L32 28 L12 20 L32 12 Z M12 38 L52 48" /><circle fill="#fff" cx="22" cy="40" r="4"/></svg>
+      </div>
+      <h3 class="service-title">Real Estate Consultancy</h3>
+      <p class="service-desc">Providing professional guidance for exploring and capitalizing on property opportunities.</p>
+    </article>
+    <article class="service-card" role="listitem" tabindex="0" aria-label="Property Development">
+      <div class="service-icon" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect fill="none" stroke="#fff" stroke-width="3" x="18" y="14" width="28" height="36" rx="3" ry="3"/><path fill="#fff" d="M32 14 v36"/></svg>
+      </div>
+      <h3 class="service-title">Property Development</h3>
+      <p class="service-desc">Supporting property development and construction for premium residential and commercial projects.</p>
+    </article>
+    <article class="service-card" role="listitem" tabindex="0" aria-label="Property Marketing">
+      <div class="service-icon" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><path fill="none" stroke="#fff" stroke-width="3" d="M24 20 L44 40 M44 20 L24 40" /></svg>
+      </div>
+      <h3 class="service-title">Property Marketing</h3>
+      <p class="service-desc">Promoting properties for sale and rent to prospective buyers, tenants, and investors effectively.</p>
+    </article>
+  </div>
+</section>
+
+<!-- FEATURED PROPERTIES -->
+<section id="featured-properties" tabindex="-1" aria-labelledby="featured-header">
+  <header class="section-header">
+    <h2 id="featured-header">Featured Properties</h2>
+    <p>Explore our selection of premium Nigerian real estate demonstration listings.</p>
+  </header>
+  <div class="properties-grid" role="list" aria-live="polite" aria-atomic="true"></div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" tabindex="-1" aria-labelledby="gallery-header">
+  <header class="section-header">
+    <h2 id="gallery-header">Gallery</h2>
+    <p>Stunning visuals capturing Lagos’ finest luxury homes and architectural designs.</p>
+  </header>
+  <div class="gallery-grid" role="list" aria-live="polite" aria-atomic="true">
+    <!-- Gallery items added dynamically -->
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section id="why-choose-us" tabindex="-1" aria-labelledby="why-header">
+  <header class="section-header">
+    <h2 id="why-header">Why Choose Us</h2>
+    <p>Your trusted partner in Lagos real estate, delivering excellence in every interaction.</p>
+  </header>
+  <div class="choices-grid" role="list">
+    <article class="choice-card" role="listitem" tabindex="0" aria-label="Professional Guidance">
+      <div class="choice-icon-container" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 64 64"><path d="M12 40 C18 28, 50 24, 52 52" /><circle cx="14" cy="38" r="4" /></svg>
+      </div>
+      <div class="choice-texts">
+        <h3 class="choice-title">Professional Guidance</h3>
+        <p class="choice-desc">Expert advice tailored to your real estate goals in Lagos, ensuring informed decisions.</p>
+      </div>
+    </article>
+    <article class="choice-card" role="listitem" tabindex="0" aria-label="Client-Focused Service">
+      <div class="choice-icon-container" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 64 64"><circle cx="32" cy="24" r="12" /><path d="M8 52 C8 40, 56 40, 56 52" /></svg>
+      </div>
+      <div class="choice-texts">
+        <h3 class="choice-title">Client-Focused Service</h3>
+        <p class="choice-desc">Personalized attention and support throughout your property journey.</p>
+      </div>
+    </article>
+    <article class="choice-card" role="listitem" tabindex="0" aria-label="Diverse Property Options">
+      <div class="choice-icon-container" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 64 64"><rect x="12" y="16" width="40" height="32" rx="3" ry="3" /><path d="M32 16 v32" /></svg>
+      </div>
+      <div class="choice-texts">
+        <h3 class="choice-title">Diverse Property Options</h3>
+        <p class="choice-desc">From luxury duplexes to commercial properties, find a perfect fit for your needs.</p>
+      </div>
+    </article>
+    <article class="choice-card" role="listitem" tabindex="0" aria-label="Transparent Communication">
+      <div class="choice-icon-container" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 64 64"><path d="M14 38 h36 v-12 H14 Z" /><path d="M22 26 h20 v8 h-20 z" /><path d="M10 20 h44 v20 h-44 z" /></svg>
+      </div>
+      <div class="choice-texts">
+        <h3 class="choice-title">Transparent Communication</h3>
+        <p class="choice-desc">Clear, timely updates to keep you informed every step of the way.</p>
+      </div>
+    </article>
+    <article class="choice-card" role="listitem" tabindex="0" aria-label="Convenient Property Search">
+      <div class="choice-icon-container" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 64 64"><circle cx="24" cy="24" r="14" /><line x1="35" y1="35" x2="52" y2="52" /></svg>
+      </div>
+      <div class="choice-texts">
+        <h3 class="choice-title">Convenient Property Search</h3>
+        <p class="choice-desc">Powerful filters and listings to find the ideal property effortlessly.</p>
+      </div>
+    </article>
+    <article class="choice-card" role="listitem" tabindex="0" aria-label="Commitment to Quality">
+      <div class="choice-icon-container" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 64 64"><path d="M32 4 L12 12 v40 l20 8 20 -8 V12 Z" /></svg>
+      </div>
+      <div class="choice-texts">
+        <h3 class="choice-title">Commitment to Quality</h3>
+        <p class="choice-desc">Delivering excellence in service, property standards, and client satisfaction.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" tabindex="-1" aria-labelledby="testimonials-header">
+  <header class="section-header">
+    <h2 id="testimonials-header">Testimonials</h2>
+    <p>Hear from our clients who have experienced UR HOME COMPANY’s dedication and service.</p>
+  </header>
+  <div class="testimonials-slider" role="list" aria-live="polite" aria-atomic="true" tabindex="0">
+    <article class="testimonial-card" role="listitem">
+      <p class="testimonial-text">"Professional, knowledgeable, and truly client-oriented. UR HOME COMPANY made it easy for me to find a stunning home in Ikoyi."</p>
+      <cite class="testimonial-author">— Lagos Property Seeker</cite>
+    </article>
+    <article class="testimonial-card" role="listitem">
+      <p class="testimonial-text">"Their attention to detail and communication throughout the rental process was outstanding. Highly recommended."</p>
+      <cite class="testimonial-author">— Business Executive, Lekki</cite>
+    </article>
+    <article class="testimonial-card" role="listitem">
+      <p class="testimonial-text">"An exceptional experience finding commercial spaces. UR HOME COMPANY delivered professional service from start to finish."</p>
+      <cite class="testimonial-author">— Lagos Entrepreneur</cite>
+    </article>
+  </div>
+</section>
+
+<!-- CONTACT US -->
+<section id="contact-us" tabindex="-1" aria-labelledby="contact-header">
+  <div class="info-section" aria-label="Company contact information">
+    <h2 id="contact-header">Contact UR HOME COMPANY</h2>
+    <p>We are ready to help you discover your next property. Reach out to us.</p>
+    <div class="info-item">
+      <svg class="info-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="var(--red-primary)" d="M21 16.5v3a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 19.5v-15A2.5 2.5 0 0 1 5.5 2h13a2.5 2.5 0 0 1 2.5 2.5v13zM7 8.5h10M7 12.5h6"/></svg>
+      <div class="info-text"><a href="mailto:official.helpdexk@gmail.com" target="_blank" rel="noopener noreferrer" aria-describedby="email-aria-desc">official.helpdexk@gmail.com</a></div>
+      <span id="email-aria-desc" class="visually-hidden">Click to open your email client to send an email</span>
+    </div>
+    <div class="info-item">
+      <svg class="info-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="var(--red-primary)" d="M6.62 10.79a15.09 15.09 0 0 0 6.59 6.59l2.14-2.13a1 1 0 0 1 1.11-.21 11.36 11.36 0 0 0 3.55.62 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A19 19 0 0 1 5 6a1 1 0 0 1 1-1h3.75a1 1 0 0 1 1 1 11.36 11.36 0 0 0 .62 3.55 1 1 0 0 1-.21 1.11z"/></svg>
+      <div class="info-text"><a href="tel:+2349030178310" aria-describedby="tel-aria-desc">09030178310</a></div>
+      <span id="tel-aria-desc" class="visually-hidden">Click to call the company</span>
+    </div>
+    <div>
+      <button class="whatsapp-btn" aria-label="Contact UR HOME COMPANY on WhatsApp" id="whatsapp-contact">
+        <svg viewBox="0 0 24 24" role="img" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+          <path d="M20.52 3.48A11.994 11.994 0 005.43 18.16L2 22l3.9-1.41a11.998 11.998 0 1014.62-17.28zm-12.6 13.18c-.26 0-1.46-.57-2.1-1.26s-1.11-1.47-1.25-2.13-.27-1.43.26-1.73l1.64-1.25.42-.63a.38.38 0 01.13-.12c.08 0 .15 0 .22.02a.38.38 0 01.32.42c-.03.49-.05 1.78.85 3.19a4.14 4.14 0 003.45 2.4c.54 0 .79-.19 1.1-.48s.83-.97 1.03-1.31.23-.3.37-.3.25 0 .38 0a.78.78 0 01.57.25c.23.24.86.84 1.02 1.01s.35.33.35.52-.77 1.52-.85 1.64-.56.86-1.38 1.35-1.82 1.3-3.55 1.3z" fill="#fff"/>
+        </svg>
+        WhatsApp
+      </button>
+    </div>
+    <div aria-label="Our office location" style="margin-top: 2rem; color: #222; font-weight: 700;">
+      <svg style="vertical-align: middle; height: 20px;" xmlns="http://www.w3.org/2000/svg" fill="var(--red-primary)" viewBox="0 0 24 24">
+        <path d="M12 2C8 2 4 6.36 4 10.5c0 5 8 11.5 8 11.5s8-6.38 8-11.5C20 6.36 16 2 12 2zM12 13.5a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/>
+      </svg>
+      <span style="margin-left:0.6rem;">Lagos, Nigeria</span>
+    </div>
+    <div class="social-icons" aria-label="Social media links" style="margin-top: 1.3rem;">
+      <a href="#" aria-label="Facebook" title="Facebook" tabindex="0" target="_blank" rel="noopener noreferrer">
+        <svg aria-hidden="true" fill="#D71920" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.97 3.64 9.06 8.4 9.88v-7h-2.54v-2.88h2.54v-2.2c0-2.5 1.49-3.88 3.77-3.88 1.09 0 2.23.19 2.23.19v2.5h-1.27c-1.25 0-1.64.78-1.64 1.57v1.75h2.8l-.45 2.88h-2.35v7c4.76-.82 8.4-4.91 8.4-9.88z"/></svg>
+      </a>
+      <a href="#" aria-label="Twitter" title="Twitter" tabindex="0" target="_blank" rel="noopener noreferrer">
+        <svg aria-hidden="true" fill="#D71920" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22.46 6c-.77.34-1.6.57-2.47.68a4.3 4.3 0 0 0 1.88-2.37 8.62 8.62 0 0 1-2.73 1.05A4.27 4.27 0 0 0 15.53 5c-2.36 0-4.27 1.9-4.27 4.26 0 .33.04.65.1.96-3.54-.17-6.68-1.87-8.78-4.44a4.2 4.2 0 0 0-.58 2.14c0 1.47.75 2.77 1.9 3.53a4.23 4.23 0 0 1-1.93-.54v.05c0 2.06 1.46 3.77 3.4 4.17a4.3 4.3 0 0 1-1.92.07 4.28 4.28 0 0 0 3.98 2.97A8.59 8.59 0 0 1 2 20.42a12.1 12.1 0 0 0 6.56 1.92c7.88 0 12.2-6.54 12.2-12.2 0-.19 0-.38-.01-.56A8.64 8.64 0 0 0 22.46 6z"/></svg>
+      </a>
+      <a href="#" aria-label="Instagram" title="Instagram" tabindex="0" target="_blank" rel="noopener noreferrer">
+        <svg aria-hidden="true" fill="#D71920" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm10 2.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zm-5 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
+      </a>
+    </div>
+  </div>
+  <form aria-label="Contact form" id="contact-form" novalidate>
+    <label for="full-name">Full Name *</label>
+    <input type="text" id="full-name" name="fullname" placeholder="Enter your full name" required aria-required="true" aria-describedby="name-error" />
+    <span class="visually-hidden" id="name-error"></span>
+
+    <label for="contact-email">Email Address *</label>
+    <input type="email" id="contact-email" name="email" placeholder="you@example.com" required aria-required="true" aria-describedby="email-error" />
+    <span class="visually-hidden" id="email-error"></span>
+
+    <label for="contact-phone">Phone Number *</label>
+    <input type="tel" id="contact-phone" name="phone" placeholder="0903XXXXXXX" required aria-required="true" aria-describedby="phone-error" pattern="^\d{10,14}$" />
+    <span class="visually-hidden" id="phone-error"></span>
+
+    <label for="contact-subject">Subject *</label>
+    <input type="text" id="contact-subject" name="subject" placeholder="Subject" required aria-required="true" aria-describedby="subject-error" />
+    <span class="visually-hidden" id="subject-error"></span>
+
+    <label for="contact-message">Message *</label>
+    <textarea id="contact-message-text" name="message" placeholder="Write your message here..." required aria-required="true" aria-describedby="message-error"></textarea>
+    <span class="visually-hidden" id="message-error"></span>
+
+    <button type="submit" aria-label="Submit contact form">Send Message</button>
+    <p id="contact-message" role="alert" aria-live="assertive"></p>
+    <p style="font-size: 0.85rem; color: #555;">* Since no backend is integrated, please send an email to <a href="mailto:official.helpdexk@gmail.com" style="color: var(--red-primary); font-weight: 700;">official.helpdexk@gmail.com</a> with your inquiry, or use the WhatsApp button above.</p>
+  </form>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-container" aria-label="Footer">
+    <div>
+      <a href="#hero" class="footer-logo" aria-label="UR HOME COMPANY Home">
+        <svg class="logo-svg" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <path fill="#D71920" d="M32 5L6 26h6v33h38V26h6L32 5z"/>
+          <path fill="#171717" d="M32 10L14 26v29h36V26L32 10z"/>
+          <text x="32" y="49" text-anchor="middle" fill="#fff" font-family="Segoe UI, Tahoma, Geneva, Verdana, sans-serif" font-weight="700" font-size="12">UR HOME</text>
+        </svg>
+        <span class="footer-logo-text">UR HOME</span>
+      </a>
+      <p class="footer-intro">Discover Properties. Experience Exceptional Living.<br>UR HOME COMPANY is your trusted partner for luxury real estate in Lagos, Nigeria.</p>
+    </div>
+    <nav aria-label="Footer quick links">
+      <h4 style="color: var(--red-primary); font-weight: 800; margin-bottom: 1rem;">Quick Links</h4>
+      <ul class="footer-list">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about-us">About Us</a></li>
+        <li><a href="#featured-properties">Properties</a></li>
+        <li><a href="#services">Our Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact-us">Contact Us</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Footer services links">
+      <h4 style="color: var(--red-primary); font-weight: 800; margin-bottom: 1rem;">Services</h4>
+      <ul class="footer-list">
+        <li>Property Sales</li>
+        <li>Rentals & Leasing</li>
+        <li>Property Management</li>
+        <li>Consultancy</li>
+        <li>Development</li>
+        <li>Marketing</li>
+      </ul>
+    </nav>
+    <address class="footer-contact" aria-label="Contact information">
+      <h4 style="color: var(--red-primary); font-weight: 800; margin-bottom: 1rem;">Contact Info</h4>
+      <div class="contact-item">
+        <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="var(--red-primary)" d="M21 16.5v3a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 19.5v-15A2.5 2.5 0 0 1 5.5 2h13a2.5 2.5 0 0 1 2.5 2.5v13zM7 8.5h10M7 12.5h6"/></svg>
+        <div><a href="mailto:official.helpdexk@gmail.com" target="_blank" rel="noopener noreferrer">official.helpdexk@gmail.com</a></div>
+      </div>
+      <div class="contact-item">
+        <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="var(--red-primary)" d="M6.62 10.79a15.09 15.09 0 0 0 6.59 6.59l2.14-2.13a1 1 0 0 1 1.11-.21 11.36 11.36 0 0 0 3.55.62 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A19 19 0 0 1 5 6a1 1 0 0 1 1-1h3.75a1 1 0 0 1 1 1 11.36 11.36 0 0 0 .62 3.55 1 1 0 0 1-.21 1.11z"/></svg>
+        <div><a href="tel:+2349030178310">09030178310</a></div>
+      </div>
+      <div class="contact-item" aria-hidden="true" style="color: var(--red-primary); font-weight: 700;">
+        Lagos, Nigeria
+      </div>
+    </address>
+  </div>
+  <div class="footer-bottom">
+    &copy; 2026 UR HOME COMPANY. All rights reserved.
+  </div>
+</footer>
+
+<!-- PROPERTY DETAILS MODAL -->
+<div id="property-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-desc" tabindex="-1" >
+  <div class="modal-content">
+    <header class="modal-header">
+      <h3 id="modal-title">Property Details</h3>
+      <button class="close-btn" aria-label="Close property details modal" id="close-modal-btn">&times;</button>
+    </header>
+    <section class="modal-body">
+      <div class="modal-gallery" aria-label="Property images gallery">
+        <!-- Images inserted dynamically -->
+      </div>
+      <div class="property-info" id="modal-desc">
+        <!-- Description added dynamically -->
+      </div>
+      <div class="features-list" aria-label="Property features">
+        <!-- Features dynamically -->
+      </div>
+      <div class="modal-buttons">
+        <a href="tel:+2349030178310" class="modal-btn" aria-label="Call UR HOME COMPANY">Contact Company</a>
+        <button class="modal-btn" id="enquiry-btn" aria-label="Make an enquiry about this property">Enquire</button>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- GALLERY IMAGE MODAL -->
+<div id="gallery-modal" tabindex="0" aria-label="Enlarged gallery image view"></div>
+
+<script>
+  "use strict";
+
+  // Navigation toggle
+  const hamburgerBtn = document.getElementById('hamburger-btn');
+  const navMenu = document.getElementById('primary-menu');
+  const navLinks = navMenu.querySelectorAll('a');
+
+  hamburgerBtn.addEventListener('click', () => {
+    const expanded = hamburgerBtn.getAttribute('aria-expanded') === 'true' || false;
+    hamburgerBtn.setAttribute('aria-expanded', !expanded);
+    navMenu.classList.toggle('open');
+  });
+  // Close menu on link click
+  navLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      if (navMenu.classList.contains('open')) {
+        navMenu.classList.remove('open');
+        hamburgerBtn.setAttribute('aria-expanded', 'false');
+      }
+    });
+  });
+
+  // Scroll smooth for Explore and Contact buttons in hero
+  document.getElementById('scrollToProperties').addEventListener('click', () => {
+    document.getElementById('featured-properties').scrollIntoView({ behavior: 'smooth' });
+  });
+  document.getElementById('scrollToContact').addEventListener('click', () => {
+    document.getElementById('contact-us').scrollIntoView({ behavior: 'smooth' });
+  });
+
+  // PROPERTY DATA - Demonstration only
+  const properties = [
+    {
+      id: 1,
+      title: "Luxury Duplex in Lekki",
+      location: "Lekki",
+      category: "Luxury Duplex",
+      status: "For Sale",
+      price: 125000000,
+      bedrooms: 5,
+      bathrooms: 6,
+      features: ["Swimming Pool", "Spacious Garden", "Gym", "Garage"],
+      description: "Experience luxury living in this stunning duplex located in the prestigious Lekki area. Featuring 5 bedrooms, 6 bathrooms, a private pool, and modern amenities, this property is perfect for upscale families or investors.",
+      images: [
+        "https://images.unsplash.com/photo-1600585154340-be6161e5e07a?auto=format&fit=crop&w=900&q=75",
+        "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=900&q=75",
+        "https://images.unsplash.com/photo-1560185127-038f85db21eb?auto=format&fit=crop&w=900&q=75"
+      ],
+      demo: true
+    },
+    {
+      id: 2,
+      title: "Modern Apartment at Ikoyi",
+      location: "Ikoyi",
+      category: "Modern Apartment",
+      status: "For Rent",
+      price: 15000000,
+      bedrooms: 3,
+      bathrooms: 3,
+      features: ["Balcony", "Gym Access", "24/7 Security", "Parking Space"],
+      description: "Beautifully designed 3-bedroom apartment in the heart of Ikoyi. Enjoy luxury amenities and breathtaking views while being close to important commercial and social hubs.",
+      images: [
+        "https://images.unsplash.com/photo-1486308510493-cb130f4b6c13?auto=format&fit=crop&w=900&q=75",
+        "https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=900&q=75",
+        "https://images.unsplash.com/photo-1600585154340-b34e10c4fc96?auto=format&fit=crop&w=900&q=75"
+      ],
+      demo: true
+    },
+    {
+      id: 3,
+      title: "Detached House in Victoria Island",
+      location: "Victoria Island",
+      category: "Detached House",
+      status: "For Sale",
+      price: 85000000,
+      bedrooms: 4,
+      bathrooms: 4,
+      features: ["Large Lawn", "Modern Kitchen", "Secure Compound", "Guest House"],
+      description: "Spacious detached home with multiple bedrooms and modern living spaces in Victoria Island. Ideal for families seeking both comfort and security.",
+      images: [
+        "https://images.unsplash.com/photo-1501183638714-8aca0eeba4f0?auto=format&fit=crop&w=900&q=75",
+        "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=75",
+        "https://images.unsplash.com/photo-1556912996-9dd7e971ad04?auto=format&fit=crop&w=900&q=75"
+      ],
+      demo: true
+    },
+    {
+      id: 4,
+      title: "Semi-Detached House in Ajah",
+      location: "Ajah",
+      category: "Semi-Detached",
+      status: "For Sale",
+      price: 38000000,
+      bedrooms: 4,
+      bathrooms: 3,
+      features: ["Parking Lot", "Modern Fixtures", "Children's Playground"],
+      description: "Cozy and affordable semi-detached home in Ajah, perfect for growing families wanting proximity to Lagos while enjoying a quiet neighborhood.",
+      images: [
+        "https://images.unsplash.com/photo-1572120360610-d971b9b83391?auto=format&fit=crop&w=900&q=75",
+        "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=900&q=75",
+        "https://images.unsplash.com/photo-1501183638714-8aca0eeba4f0?auto=format&fit=crop&w=900&q=75"
+      ],
+      demo: true
+    },
+    {
+      id: 5,
+      title: "Terrace House in Ikeja",
+      location: "Ikeja",
+      category: "Terrace House",
+      status: "For Rent",
+      price: 30000000,
+      bedrooms: 3,
+      bathrooms: 3,
+      features: ["Gated Community", "Good Security", "Garage"],
+      description: "Elegant terrace house located in Ikeja with modern amenities and a secure environment. Ideal for medium-sized families and professionals.",
+      images: [
+        "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=900&q=75",
+        "https://images.unsplash.com/photo-1549187774-b4e9b0445b8e?auto=format&fit=crop&w=900&q=75",
+        "https://images.unsplash.com/photo-1486308510493-cb130f4b6c13?auto=format&fit=crop&w=900&q=75"
+      ],
+      demo: true
+    },
+    {
+      id: 6,
+      title: "Residential Land in Banana Island",
+      location: "Banana Island",
+      category: "Residential Land",
+      status: "For Sale",
+      price: 260000000,
+      bedrooms: null,
+      bathrooms: null,
+      features: ["Prime Location", "Ready For Development", "Secure"],
+      description: "Prime residential land available on the prestigious Banana Island. Perfect for building your dream luxury home or investment property.",
+      images: [
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=900&q=75",
+        "https://images.unsplash.com/photo-1509228627152-bf8b1b087e6a?auto=format&fit=crop&w=900&q=75",
+        "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=900&q=75"
+      ],
+      demo: true
+    },
+    {
+      id: 7,
+      title: "Commercial Property in Victoria Island",
+      location: "Victoria Island",
+      category: "Commercial Property",
+      status: "For Lease",
+      price: 320000000,
+      bedrooms: null,
+      bathrooms: 6,
+      features: ["Prime Business District", "Parking", "Elevator", "Security"],
+      description: "Excellent commercial office space located in the heart of Victoria Island, suited for businesses looking for a prestigious address.",
+      images: [
+        "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=900&q=75",
+        "https://images.unsplash.com/photo-1556912996-9dd7e971ad04?auto=format&fit=crop&w=900&q=75",
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=900&q=75"
+      ],
+      demo: true
+    },
+    {
+      id: 8,
+      title: "Luxury Apartment in Banana Island",
+      location: "Banana Island",
+      category: "Modern Apartment",
+      status: "For Sale",
+      price: 180000000,
+      bedrooms: 4,
+      bathrooms: 4,
+      features: ["Ocean View", "Luxury Amenities", "Security", "Gym"],
+      description: "Spacious luxury apartment on Banana Island with spectacular views, designed with the highest quality finishes and amenities.",
+      images: [
+        "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=900&q=75",
+        "https://images.unsplash.com/photo-1549187774-b4e9b0445b8e?auto=format&fit=crop&w=900&q=75",
+        "https://images.unsplash.com/photo-1509228627152-bf8b1b087e6a?auto=format&w=900&q=75"
+      ],
+      demo: true
+    }
+  ];
+
+  // Format price to Nigerian Naira string
+  function formatPrice(num) {
+    return '₦' + num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+  }
+
+  // Create SVG icons for bedrooms and bathrooms
+  function bedroomIcon() {
+    return `
+    <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="16" height="16" fill="#D71920" xmlns="http://www.w3.org/2000/svg">
+      <path d="M9 9H15V15H9z" stroke="#D71920" stroke-width="1.5" fill="none"></path>
+      <path d="M2 18h20M4 18v-9a4 4 0 0 1 8 0v9M12 18v-7a4 4 0 0 1 8 0v7" stroke="#D71920" stroke-width="1.5" fill="none"/>
+    </svg>`;
+  }
+  function bathroomIcon() {
+    return `
+    <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="16" height="16" fill="#D71920" xmlns="http://www.w3.org/2000/svg">
+      <path d="M7 11h10v8a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2v-8z" stroke="#D71920" stroke-width="1.5" fill="none"/>
+      <path d="M11 8h2v3h-2z" fill="#D71920"/>
+      <path d="M14 8C13.44 10.56 10.56 10.56 10 8" stroke="#D71920" stroke-width="1.5" fill="none"/>
+    </svg>`;
+  }
+
+  // Set status label class
+  function getStatusClass(status) {
+    const s = status.toLowerCase();
+    if (s.includes("sale")) return "label-sale";
+    if (s.includes("rent") || s.includes("lease")) return "label-rent";
+    return "label-sample";
+  }
+
+  // Render properties to grid
+  const propertiesGrid = document.querySelector('#featured-properties .properties-grid');
+
+  function renderProperties(list) {
+    propertiesGrid.innerHTML = '';
+    if (list.length === 0) {
+      propertiesGrid.innerHTML = `<p style="grid-column:1/-1; font-size:1.2rem; color:#555;">No properties found matching your criteria.</p>`;
+      return;
+    }
+    list.forEach(({id, title, location, category, status, price, bedrooms, bathrooms, demo, images}) => {
+      const labelClass = getStatusClass(status);
+      propertiesGrid.insertAdjacentHTML('beforeend', `
+      <article class="property-card" tabindex="0" aria-labelledby="property-title-${id}" aria-describedby="property-desc-${id}" data-prop-id="${id}">
+        <div class="property-image-container">
+          <img src="${images[0]}" alt="${title} - ${category} in ${location}" loading="lazy" decoding="async" />
+          <div class="property-label ${labelClass}">${status.toUpperCase()} ${demo ? "(Demo)" : ""}</div>
+        </div>
+        <div class="property-content">
+          <h3 id="property-title-${id}" class="property-title">${title}</h3>
+          <div class="property-location">${location}</div>
+          <div class="property-category">${category}</div>
+          <div class="property-price">${formatPrice(price)} (Demo)</div>
+          <div class="property-details" aria-label="Bedrooms and bathrooms info">
+            <div class="property-detail-item" aria-label="Number of bedrooms">${bedroomIcon()}<span>${bedrooms ?? '-'}</span></div>
+            <div class="property-detail-item" aria-label="Number of bathrooms">${bathroomIcon()}<span>${bathrooms ?? '-'}</span></div>
+          </div>
+          <button class="view-details-btn" aria-label="View details of ${title}" data-id="${id}">View Details</button>
+        </div>
+      </article>
+      `);
+    });
+  }
+
+  renderProperties(properties);
+
+  // Handle property search/filter
+  const searchForm = document.getElementById('property-search');
+
+  function priceInRange(price, range) {
+    switch(range) {
+      case 'below5': return price < 5000000;
+      case '5to20': return price >= 5000000 && price <= 20000000;
+      case '20to50': return price > 20000000 && price <= 50000000;
+      case 'above50': return price > 50000000;
+      default: return true;
+    }
+  }
+
+  searchForm.addEventListener('submit', e => {
+    e.preventDefault();
+    const location = searchForm.location.value;
+    const type = searchForm.type.value;
+    const priceRange = searchForm.price.value;
+
+    let filtered = properties.filter(p => {
+      return (!location || p.location === location)
+          && (!type || p.category === type)
+          && priceInRange(p.price, priceRange);
+    });
+    renderProperties(filtered);
+  });
+
+  // PROPERTY DETAILS MODAL LOGIC
+  const propertyModal = document.getElementById('property-modal');
+  const modalTitle = propertyModal.querySelector('#modal-title');
+  const modalGallery = propertyModal.querySelector('.modal-gallery');
+  const modalDesc = propertyModal.querySelector('.property-info');
+  const featuresList = propertyModal.querySelector('.features-list');
+  const closeModalBtn = propertyModal.querySelector('#close-modal-btn');
+  const enquiryBtn = propertyModal.querySelector('#enquiry-btn');
+
+  // Open modal with property details
+  function openPropertyModal(prop) {
+    modalTitle.textContent = prop.title;
+    modalGallery.innerHTML = '';
+    prop.images.forEach((src, i) => {
+      modalGallery.insertAdjacentHTML('beforeend', `<img src="${src}" alt="Image ${i+1} of ${prop.title}" loading="lazy" tabindex="0"/>`);
+    });
+    modalDesc.innerHTML = `<p>${prop.description}</p>
+      <p><strong>Location:</strong> ${prop.location}</p>
+      <p><strong>Price:</strong> ${formatPrice(prop.price)} (Demonstration)</p>`;
+    featuresList.innerHTML = '';
+    if (prop.bedrooms !== null) {
+      featuresList.insertAdjacentHTML('beforeend',
+        `<div class="feature-item" aria-label="Bedrooms">
+          ${bedroomIcon()}<span>${prop.bedrooms} Bedrooms</span>
+        </div>`);
+    }
+    if (prop.bathrooms !== null) {
+      featuresList.insertAdjacentHTML('beforeend',
+        `<div class="feature-item" aria-label="Bathrooms">
+          ${bathroomIcon()}<span>${prop.bathrooms} Bathrooms</span>
+        </div>`);
+    }
+    prop.features.forEach(feature => {
+      featuresList.insertAdjacentHTML('beforeend',
+        `<div class="feature-item" aria-label="${feature}">${getFeatureIcon()}<span>${feature}</span></div>`);
+    });
+
+    // Show modal
+    propertyModal.classList.add('open');
+    propertyModal.focus();
+    disableScroll(true);
+  }
+
+  // Feature generic icon
+  function getFeatureIcon() {
+    return `<svg viewBox="0 0 20 20" width="20" height="20" fill="var(--red-primary)" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="10" cy="10" r="8"/>
+    </svg>`;
+  }
+
+  // Close modal logic
+  closeModalBtn.addEventListener('click', () => {
+    propertyModal.classList.remove('open');
+    disableScroll(false);
+  });
+  propertyModal.addEventListener('click', e => {
+    if (e.target === propertyModal) {
+      propertyModal.classList.remove('open');
+      disableScroll(false);
+    }
+  });
+  // Keyboard accessibility
+  document.addEventListener('keydown', e => {
+    if (e.key === "Escape" && propertyModal.classList.contains('open')) {
+      propertyModal.classList.remove('open');
+      disableScroll(false);
+    }
+    if (e.key === "Escape" && galleryModal.classList.contains('open')) {
+      galleryModal.classList.remove('open');
+    }
+  });
+
+  // Enquiry alert
+  enquiryBtn.addEventListener('click', () => {
+    alert("To enquire about this property, please contact us via phone, WhatsApp or email listed in the Contact section.");
+  });
+
+  // Property card view details button open modal
+  propertiesGrid.addEventListener('click', e => {
+    if (e.target.matches('.view-details-btn')) {
+      const propId = parseInt(e.target.getAttribute('data-id'));
+      const prop = properties.find(p => p.id === propId);
+      if (prop) openPropertyModal(prop);
+    }
+  });
+
+  // Disable scroll utility (true to disable)
+  function disableScroll(disable) {
+    if (disable) {
+      document.body.style.overflow = 'hidden';
+    } else {
+      document.body.style.overflow = '';
+    }
+  }
+
+  // PROPERTY MODAL IMAGE ZOOM (Lightbox)
+  modalGallery.addEventListener('click', e => {
+    if (e.target.tagName === 'IMG') {
+      openGalleryModal(e.target.src, e.target.alt);
+    }
+  });
+
+  modalGallery.addEventListener('keydown', e => {
+    if ((e.key === "Enter" || e.key === " ") && e.target.tagName === "IMG") {
+      e.preventDefault();
+      openGalleryModal(e.target.src, e.target.alt);
+    }
+  });
+
+  // GALLERY SECTION IMAGES
+  const galleryGrid = document.querySelector('#gallery .gallery-grid');
+  const galleryImages = [
+    {
+      src: "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=900&q=80",
+      alt: "Luxury House Exterior Architecture"
+    },
+    {
+      src: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
+      alt: "Modern living room with sophisticated interiors"
+    },
+    {
+      src: "https://images.unsplash.com/photo-1472220625704-91e1462799b2?auto=format&fit=crop&w=900&q=80",
+      alt: "Sleek modern kitchen with island and appliances"
+    },
+    {
+      src: "https://images.unsplash.com/photo-1501183638714-8aca0eeba4f0?auto=format&fit=crop&w=900&q=80",
+      alt: "Elegant bedroom interior with minimalistic design"
+    },
+    {
+      src: "https://images.unsplash.com/photo-1556912996-9dd7e971ad04?auto=format&fit=crop&w=900&q=80",
+      alt: "Swimming pool surrounded by luxury house"
+    },
+    {
+      src: "https://images.unsplash.com/photo-1509228627152-bf8b1b087e6a?auto=format&fit=crop&w=900&q=80",
+      alt: "Modern apartment building exterior facade"
+    },
+    {
+      src: "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=900&q=80",
+      alt: "Contemporary architectural design with glass facade"
+    },
+    {
+      src: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=900&q=80",
+      alt: "Spacious modern luxury home exterior"
+    }
+  ];
+
+  galleryImages.forEach(({src, alt}) => {
+    const div = document.createElement('div');
+    div.classList.add('gallery-item');
+    div.setAttribute('tabindex', '0');
+    div.setAttribute('role', 'listitem');
+    div.setAttribute('aria-label', alt);
+    div.innerHTML = `<img src="${src}" alt="${alt}" loading="lazy" decoding="async" />`;
+    galleryGrid.appendChild(div);
+  });
+
+  // Gallery modal
+  const galleryModal = document.getElementById('gallery-modal');
+
+  function openGalleryModal(src, alt) {
+    galleryModal.innerHTML = `<img src="${src}" alt="${alt}">`;
+    galleryModal.classList.add('open');
+    galleryModal.focus();
+  }
+  galleryModal.addEventListener('click', () => {
+    galleryModal.classList.remove('open');
+  });
+
+  galleryModal.addEventListener('keydown', e => {
+    if (e.key === "Escape") {
+      galleryModal.classList.remove('open');
+    }
+  });
+
+  // Smooth scroll spy highlight nav links
+  const sectionIds = ['hero', 'about-us', 'featured-properties', 'services', 'gallery', 'testimonials', 'contact-us'];
+  const navLinksArr = Array.from(navLinks).filter(l => sectionIds.some(id => l.getAttribute('href') === '#' + id));
+  const observerOptions = { rootMargin: '-30% 0px -66%', threshold: 0 };
+
+  function onSectionIntersect(entries) {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinksArr.forEach(link => {
+          if (link.getAttribute('href') === '#' + entry.target.id) {
+            link.classList.add('active');
+          } else {
+            link.classList.remove('active');
+          }
+        });
+      }
+    });
+  }
+  const observer = new IntersectionObserver(onSectionIntersect, observerOptions);
+  sectionIds.forEach(id => {
+    const section = document.getElementById(id);
+    if (section) observer.observe(section);
+  });
+
+  // CONTACT FORM VALIDATION & SUBMISSION LOGIC
+  const contactForm = document.getElementById('contact-form');
+  const contactMsg = document.getElementById('contact-message');
+
+  contactForm.addEventListener('submit', function(e) {
+    e.preventDefault();
+    contactMsg.textContent = '';
+    // Clear aria error messages
+    ['name-error', 'email-error', 'phone-error', 'subject-error', 'message-error'].forEach(id => {
+      document.getElementById(id).textContent = '';
+    });
+
+    let valid = true;
+    const inputs = {
+      fullname: contactForm.fullname,
+      email: contactForm.email,
+      phone: contactForm.phone,
+      subject: contactForm.subject,
+      message: contactForm.message
+    };
+
+    // Validate name
+    if (!inputs.fullname.value.trim()) {
+      valid = false;
+      document.getElementById('name-error').textContent = 'Full Name is required.';
+    }
+    // Validate email
+    if (!inputs.email.value.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(inputs.email.value.trim())) {
+      valid = false;
+      document.getElementById('email-error').textContent = 'Valid Email is required.';
+    }
+    // Validate phone - Nigerian phone number digits only (10-14 digits)
+    if (!inputs.phone.value.trim() || !/^\d{10,14}$/.test(inputs.phone.value.trim())) {
+      valid = false;
+      document.getElementById('phone-error').textContent = 'Valid Phone Number is required (10-14 digits).';
+    }
+    // Validate subject
+    if (!inputs.subject.value.trim()) {
+      valid = false;
+      document.getElementById('subject-error').textContent = 'Subject is required.';
+    }
+    // Validate message
+    if (!inputs.message.value.trim()) {
+      valid = false;
+      document.getElementById('message-error').textContent = 'Message is required.';
+    }
+
+    if (!valid) {
+      contactMsg.style.color = '#b13232';
+      contactMsg.textContent = 'Please fix the errors above before submitting.';
+      return;
+    }
+
+    // Show instructions after valid form submission attempt
+    contactMsg.style.color = '#0a8222';
+    contactMsg.textContent = 'Thank you for your message! ' +
+      'Please send an email to official.helpdexk@gmail.com with your details or contact us via WhatsApp or phone. ' +
+      'This form does not automatically send messages.';
+    contactForm.reset();
+  });
+
+  // WhatsApp contact button action
+  document.getElementById('whatsapp-contact').addEventListener('click', () => {
+    // Format phone as +2349030178310
+    const phone = '+2349030178310';
+    const text = encodeURIComponent("Hello UR HOME COMPANY, I would like to inquire about your real estate services.");
+    const url = `https://wa.me/${phone.replace(/^\+/, '')}?text=${text}`;
+    window.open(url, '_blank', 'noopener,noreferrer');
+  });
+
+</script>
+
+</body>
+</html>
